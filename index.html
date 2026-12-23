@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PerfectMatch - Find Your Life Partner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">Perfect<span>Match</span></div>
+
+        <nav id="navbar">
+            <a href="#home">Home</a>
+            <a href="#profiles">Profiles</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <button class="login" onclick="showLogin()">Login</button>
+            <button class="register" onclick="showRegister()">Register</button>
+        </div>
+
+        <div class="menu" onclick="toggleMenu()">☰</div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Find Your <span>Perfect Life Partner</span></h1>
+            <p>Thousands of happy relationships begin with one match.</p>
+
+            <div class="search-box">
+                <select id="gender">
+                    <option value="">I'm looking for</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+
+                <select id="age">
+                    <option value="">Age</option>
+                    <option>18-25</option>
+                    <option>26-30</option>
+                    <option>31-35</option>
+                    <option>36-40</option>
+                </select>
+
+                <select id="religion">
+                    <option value="">Religion</option>
+                    <option>Hindu</option>
+                    <option>Muslim</option>
+                    <option>Christian</option>
+                    <option>Sikh</option>
+                    <option>Other</option>
+                </select>
+
+                <button onclick="searchProfiles()">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profiles -->
+    <section class="profiles" id="profiles">
+        <h2>Featured Profiles</h2>
+        <p class="subtitle">Meet people who are looking for a beautiful relationship.</p>
+
+        <div class="profile-container" id="profileContainer">
+
+            <div class="profile-card" data-gender="Female" data-age="26" data-religion="Hindu">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500" alt="Profile">
+                <div class="profile-info">
+                    <h3>Priya Sharma</h3>
+                    <p>26 Years | Hindu</p>
+                    <p>Mumbai, Maharashtra</p>
+                    <button onclick="viewProfile('Priya Sharma')">View Profile</button>
+                </div>
+            </div>
+
+            <div class="profile-card" data-gender="Male" data-age="29" data-religion="Hindu">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500" alt="Profile">
+                <div class="profile-info">
+                    <h3>Rahul Patil</h3>
+                    <p>29 Years | Hindu</p>
+                    <p>Pune, Maharashtra</p>
+                    <button onclick="viewProfile('Rahul Patil')">View Profile</button>
+                </div>
+            </div>
+
+            <div class="profile-card" data-gender="Female" data-age="24" data-religion="Christian">
+                <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=500" alt="Profile">
+                <div class="profile-info">
+                    <h3>Anjali Roy</h3>
+                    <p>24 Years | Christian</p>
+                    <p>Delhi, India</p>
+                    <button onclick="viewProfile('Anjali Roy')">View Profile</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>Why Choose PerfectMatch?</h2>
+        <div class="features">
+            <div>
+                <h3>❤️ Genuine Profiles</h3>
+                <p>Connect with people looking for meaningful relationships.</p>
+            </div>
+
+            <div>
+                <h3>🔒 Privacy First</h3>
+                <p>Your personal information deserves protection.</p>
+            </div>
+
+            <div>
+                <h3>💍 Better Matches</h3>
+                <p>Discover compatible life partners.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h2>PerfectMatch</h2>
+        <p>Making beautiful relationships happen.</p>
+        <p>© 2026 PerfectMatch. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle">Welcome</h2>
+
+            <input type="text" id="userName" placeholder="Full Name">
+            <input type="email" placeholder="Email Address">
+            <input type="password" placeholder="Password">
+
+            <button onclick="submitForm()">Continue</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
